@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 I'm Cristiano, I am a theoretical physicist. I am postdoc at the Université Libre de Bruxelles (ULB), in the group of [Nathan Goldman](https://www.nathan-goldman-physics.com/), currently focusing on quantum simulation of topological states of matter. I have a fascination for the properties of matter that challenge our understanding beyond traditional paradigms, for example those driven by quantum fluctuations and coherence or in systems perturbed away from equilibrium.
-In my research, my emphasis is on developing methodological ways to deal with complex systems rooted in statical physics. These include information theory (both classical and quantum), field-theoretical methods, hydrodynamics, integrability, probability theory and randomness (network theory, random matrices), and numerical methods (data mining, unsupervised learning, exact diagonalization, Monte Carlo methods).
+In my research, my emphasis is on developing methodological ways to deal with complex systems rooted in statistical physics. These include information theory (both classical and quantum), field-theoretical methods, hydrodynamics, integrability, probability theory and randomness (network theory, random matrices), and numerical methods (data mining, unsupervised learning, exact diagonalization, Monte Carlo methods). An important aspect of my approach is to develop physical intuition by relating theoretical ideas to [experimentally accessible settings](https://www.youtube.com/watch?v=LIxvQMhttq4) .
 
 Research interests and highlights:
 ======
